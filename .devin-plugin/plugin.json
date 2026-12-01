@@ -1,0 +1,7 @@
+{
+  "name": "aidlc-plugin",
+  "version": "1.0.0",
+  "description": "Devin plugin for routing to existing AI-DLC agents and the complete 33-stage workflow.",
+  "skills": "./skills",
+  "agents": "./agents"
+}
